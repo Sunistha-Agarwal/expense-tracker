@@ -17,12 +17,14 @@ function App() {
     setExpenses([newExpense, ...expenses]);
   };
 
-  return (
-    <div style={{ maxWidth: 400, margin: "2rem auto" }}>
-      <h2>Expense Tracker</h2>
-      <ExpenseForm onAdd={handleAddExpense} />
-      <ExpenseList expenses={expenses} />
-    </div>
+  return(
+  <>
+    <div className="max-w-md mx-auto mt-8 p-6 bg-white rounded-lg shadow-lg">
+    <h2 className="text-2xl font-bold mb-6 text-center text-gray-800">Expense Tracker</h2>
+    <ExpenseForm onAdd={handleAddExpense} />
+    <ExpenseList expenses={expenses} />
+  </div>
+  </>
   );
 }
 
